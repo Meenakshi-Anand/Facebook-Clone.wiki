@@ -7,18 +7,18 @@ MVP List
   * Users can use a demo login to try the site.
   * Users can't use certain features without logging in .
 
-3. **Profile **
+3. **Profile**
   * 
 
 4. **Friending** 
   * 
 
-5. **Comments **
+5. **Comments**
   *
 
 6. **NewsFeed**
   * 
 
-7.**Production README**
+7. **Production README**
 
 
