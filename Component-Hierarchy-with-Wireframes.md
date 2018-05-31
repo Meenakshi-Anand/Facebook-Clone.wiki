@@ -32,7 +32,7 @@ React Component Hierarchy with Wireframes
   * AddFriendForm
 
 * PostIndex (of Profile )
- *PostIndexItems
+ * PostIndexItems
 
 ![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/Profile.jpg)
 
@@ -41,24 +41,24 @@ Approve / Reject Friend Request
 * Nav Bar
   * AddFriendFormContainer 
   * AddFriendForm
-*Post Form
+* Post Form
 
 ![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/FriendRequests.jpg)
 
 **Comments And Posts**
 
-*PostIndexContainer 
-  *PostForm 
+* PostIndexContainer 
+  * PostForm 
 
-*CommentsContainer 
-  *comments form 
+* CommentsContainer 
+  * commentsForm 
 
 ![posts](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/FriendsProfile.jpg)
 
 **NewsFeed**
 
-*NewsFeedIndexContainer
-  *NewFeedIndexItem 
-  *PostForm
+* NewsFeedIndexContainer
+  * NewFeedIndexItem 
+  * PostForm
 
 ![homepage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/HomePage.jpg)
