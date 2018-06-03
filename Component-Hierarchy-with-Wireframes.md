@@ -17,11 +17,12 @@ React Component Hierarchy with Wireframes
   * UserFormContainer 
   * UserForm
 
-![Login Page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/LoginPage.jpg)
+![login page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/LoginPage.jpg)
+
 
 * Logout 
 
-![LogoutPage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/logout.jpg)
+![logout page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/logout.jpg)
 
 **Profiles and Friendship** 
 
@@ -34,7 +35,7 @@ React Component Hierarchy with Wireframes
 * PostIndex (of Profile )
  * PostIndexItems
 
-![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/Profile.jpg)
+![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/Profile.jpg)
 
 Approve / Reject Friend Request 
 
@@ -43,7 +44,7 @@ Approve / Reject Friend Request
   * AddFriendForm
 * Post Form
 
-![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/FriendRequests.jpg)
+![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendRequests.jpg)
 
 **Comments And Posts**
 
@@ -53,7 +54,7 @@ Approve / Reject Friend Request
 * CommentsContainer 
   * commentsForm 
 
-![posts](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/FriendsProfile.jpg)
+![posts](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendsProfile.jpg)
 
 **NewsFeed**
 
@@ -61,4 +62,4 @@ Approve / Reject Friend Request
   * NewFeedIndexItem 
   * PostForm
 
-![homepage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/Wireframes/HomePage.jpg)
+![homepage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/HomePage.jpg)
