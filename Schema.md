@@ -1,4 +1,4 @@
-**Users **
+**Users**
 
 ![users table](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/usersTable.jpg)
 
