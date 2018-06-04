@@ -1,22 +1,22 @@
 React Component Hierarchy with Wireframes
 
-**General**
-* App 
+# **General**
+## * App 
   * `NavBar`
   * `MainPage` (all other Components are rendered inside here)
   * `Footer`
 
-**Users**
-* Sign Up / Log In
+## **Users**
+## (Sign Up / Log In)
 
-* Nav Bar 
+## * Nav Bar 
   * Components
      * `SessionFormContainer` 
      * `SessionForm` 
      *  State: `session`
      *  Route: `/#/login`
 
-* Main Page 
+## * Main Page 
   * Components
     * `UserFormContainer` 
     * `UserForm`
@@ -26,7 +26,7 @@ React Component Hierarchy with Wireframes
 ![login page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/LoginPage.jpg)
 
 
-* Logout 
+## * Logout 
   * Components
      * `SessionFormContainer` 
      * `SessionForm` 
@@ -35,9 +35,9 @@ React Component Hierarchy with Wireframes
 
 ![logout page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/logout.jpg)
 
-**Profiles and Friendship** 
+## **Profiles and Friendship** 
 
-* Add Friend 
+## * Add Friend 
 
 * ProfileViewContainer
   * Components
@@ -54,7 +54,7 @@ React Component Hierarchy with Wireframes
    * Route: `/#/users/:userId`
 ![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/Profile.jpg)
 
-Approve / Reject Friend Request 
+## Approve / Reject Friend Request 
 
 * Nav Bar
   * Components
@@ -66,9 +66,9 @@ Approve / Reject Friend Request
 
 ![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendRequests.jpg)
 
-**Comments And Posts**
+## **Comments And Posts**
 
-*Posts
+## *Posts
  * Components
    * `PostIndex` + `PostIndexContainer`
    * `PostIndexItems`
@@ -77,7 +77,7 @@ Approve / Reject Friend Request
    * State: `users` `posts`
    * Route: `/#/users/:userId`
 
-* CommentsContainer 
+## * Comments
   * Components
    * `PostShowContainer`
    * `Comments Form` + `CreateCommentContainer` + `EditCommentContainer`
@@ -85,7 +85,7 @@ Approve / Reject Friend Request
    * Route: `/#/users/:userId/posts/:postId/comments`
 ![posts](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendsProfile.jpg)
 
-**NewsFeed**
+## **NewsFeed**
 
 * Components
    * `NewsFeedShowContainer`
