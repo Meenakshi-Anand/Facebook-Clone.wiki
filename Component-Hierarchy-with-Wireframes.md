@@ -2,25 +2,36 @@ React Component Hierarchy with Wireframes
 
 **General**
 * App 
-  * NavBar
-  * MainPage (all other Components are rendered inside here)
-  * Footer
+  * `NavBar`
+  * `MainPage` (all other Components are rendered inside here)
+  * `Footer`
 
 **Users**
 * Sign Up / Log In
 
 * Nav Bar 
-  * SessionFormContainer 
-  * SessionForm 
+  * Components
+     * `SessionFormContainer` 
+     * `SessionForm` 
+     *  State: `session`
+     *  Route: `/#/login'
 
 * Main Page 
-  * UserFormContainer 
-  * UserForm
+  * Components
+    * `UserFormContainer` 
+    * `UserForm`
+    * State: `users`
+    * Route: `/#/signup`
 
 ![login page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/LoginPage.jpg)
 
 
 * Logout 
+  * Components
+     * `SessionFormContainer` 
+     * `SessionForm` 
+     *  State: `session`
+     *  Route: `/#/logout'
 
 ![logout page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/logout.jpg)
 
@@ -29,37 +40,57 @@ React Component Hierarchy with Wireframes
 * Add Friend 
 
 * ProfileViewContainer
-  * AddFriendFormContainer 
-  * AddFriendForm
+  * Components
+    * `AddFriendFormContainer` 
+    * `AddFriendForm`
+    * State: `users`
+    * Route: `/#/users/:userId`
 
 * PostIndex (of Profile )
- * PostIndexItems
-
+ * Components
+   * `PostIndex` + `PostIndexContainer`
+   * `PostIndexItems`
+   * State: `users` `posts`
+   * Route: `/#/users/:userId`
 ![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/Profile.jpg)
 
 Approve / Reject Friend Request 
 
 * Nav Bar
-  * AddFriendFormContainer 
-  * AddFriendForm
-* Post Form
+  * Components
+    * `AddFriendFormContainer` 
+    * `AddFriendForm`
+    * State: `users`
+    * Route: `/#/users/:userId`
+  
 
 ![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendRequests.jpg)
 
 **Comments And Posts**
 
-* PostIndexContainer 
-  * PostForm 
+*Posts
+ * Components
+   * `PostIndex` + `PostIndexContainer`
+   * `PostIndexItems`
+   * `PostShow` + `PostShowContainer`
+   * `Post Form` + `CreatePostContainer` + `EditPostContainer`
+   * State: `users` `posts`
+   * Route: `/#/users/:userId`
 
 * CommentsContainer 
-  * commentsForm 
-
+  * Components
+   * `PostShowContainer`
+   * `Comments Form` + `CreateCommentContainer` + `EditCommentContainer`
+   * State: `users` `posts` `comments`
+   * Route: `/#/users/:userId/posts/:postId/comments`
 ![posts](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendsProfile.jpg)
 
 **NewsFeed**
 
-* NewsFeedIndexContainer
-  * NewFeedIndexItem 
-  * PostForm
+* Components
+   * `NewsFeedShowContainer`
+   * `NewsFeedShow`
+   * State: `users` `posts`
+   * Route: `/#/users/:userId/newsfeed`
 
 ![homepage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/HomePage.jpg)
