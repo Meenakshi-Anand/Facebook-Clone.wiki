@@ -46,11 +46,11 @@ React Component Hierarchy with Wireframes
     * Route: `/#/users/:userId`
 
 * PostIndex (of Profile )
- * Components
-   * `PostIndex` + `PostIndexContainer`
-   * `PostIndexItems`
-   * State: `users` `posts`
-   * Route: `/#/users/:userId`
+  * Components
+    * `PostIndex` + `PostIndexContainer`
+    * `PostIndexItems`
+    * State: `users` `posts`
+    * Route: `/#/users/:userId`
 ![ProfilePage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/Profile.jpg)
 
 ## Approve / Reject Friend Request 
