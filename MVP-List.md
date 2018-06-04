@@ -1,5 +1,4 @@
 
-This project is a Facebook clone, an interactive social media application that allow users to share posts with friends.
 
 ### 1.**New account creation, login, and guest/demo login - (06/05/2018 1day)**
   * Users can sign up, sign in, log out.
