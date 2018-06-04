@@ -9,14 +9,14 @@ React Component Hierarchy with Wireframes
 ## **Users**
 ## (Sign Up / Log In)
 
-## * Nav Bar 
+##  Nav Bar 
   * Components
      * `SessionFormContainer` 
      * `SessionForm` 
      *  State: `session`
      *  Route: `/#/login`
 
-## * Main Page 
+##  Main Page 
   * Components
     * `UserFormContainer` 
     * `UserForm`
@@ -26,7 +26,7 @@ React Component Hierarchy with Wireframes
 ![login page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/LoginPage.jpg)
 
 
-## * Logout 
+## Logout 
   * Components
      * `SessionFormContainer` 
      * `SessionForm` 
@@ -37,7 +37,7 @@ React Component Hierarchy with Wireframes
 
 ## **Profiles and Friendship** 
 
-## * Add Friend 
+##  Add Friend 
 
 * ProfileViewContainer
   * Components
@@ -66,9 +66,7 @@ React Component Hierarchy with Wireframes
 
 ![FriendRequests](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/FriendRequests.jpg)
 
-## **Comments And Posts**
-
-## *Posts
+## Posts
  * Components
    * `PostIndex` + `PostIndexContainer`
    * `PostIndexItems`
@@ -77,7 +75,7 @@ React Component Hierarchy with Wireframes
    * State: `users` `posts`
    * Route: `/#/users/:userId`
 
-## * Comments
+## Comments
   * Components
    * `PostShowContainer`
    * `Comments Form` + `CreateCommentContainer` + `EditCommentContainer`
