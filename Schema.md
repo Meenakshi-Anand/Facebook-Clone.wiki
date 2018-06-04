@@ -1,6 +1,6 @@
 ### **Users**
 
-| column_name        | data type     | details                   |
+| ### column_name    | ### data typ  | ### details               |
 | -------------      |:-------------:| -----:                    |
 | `id`               | integer       | not null, primary key     |
 | `fname`            | string        | not null                  |
@@ -21,7 +21,7 @@
 
 ### **Friends**
 
-| column_name        | data type     | details                        |
+| ### column_name    | ### data type | ### details                    |
 | -------------      |:-------------:| -----:                         |
 | `id`               | integer       | not null, primary key          |
 | `requestor_id`     | integer       | not null, indexed, foreign key |
@@ -38,7 +38,7 @@
 
 ### **Posts**
 
-| column_name        | data type     | details                        |
+| ### column_name    | ### data type | ### details                    |
 | -------------      |:-------------:| -----:                         |
 | `id`               | integer       | not null, primary key          |
 | `author_id`        | integer       | not null, indexed, foreign key |
@@ -55,7 +55,7 @@
 
 ### **Comments**
 
-| column_name        | data type     | details                        |
+| ### column_name    | ### data type | ### details                    |
 | -------------      |:-------------:| -----:                         |
 | `id`               | integer       | not null, primary key          |
 | `author_id`        | integer       | not null, indexed, foreign key |
