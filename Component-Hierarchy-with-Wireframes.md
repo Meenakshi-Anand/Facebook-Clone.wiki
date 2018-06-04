@@ -1,7 +1,7 @@
 React Component Hierarchy with Wireframes
 
 # **General**
-## * App 
+##  App 
   * `NavBar`
   * `MainPage` (all other Components are rendered inside here)
   * `Footer`
