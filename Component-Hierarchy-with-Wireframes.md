@@ -91,6 +91,6 @@ Approve / Reject Friend Request
    * `NewsFeedShowContainer`
    * `NewsFeedShow`
    * State: `users` `posts`
-   * Route: `/#/users/:userId/newsfeed`
+   * Route: `/#/users/:userId/newsFeed`
 
 ![homepage](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/HomePage.jpg)
