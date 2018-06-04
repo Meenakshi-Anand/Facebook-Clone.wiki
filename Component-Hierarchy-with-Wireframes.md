@@ -38,7 +38,7 @@ React Component Hierarchy with Wireframes
 
 ##  Add Friend 
 
-* ProfileViewContainer
+* ProfileView
   * Components
     * `AddFriendFormContainer` 
     * `AddFriendForm`
