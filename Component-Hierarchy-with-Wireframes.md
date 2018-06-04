@@ -7,7 +7,6 @@ React Component Hierarchy with Wireframes
   * `Footer`
 
 ## **Users**
-## (Sign Up / Log In)
 
 ##  Nav Bar 
   * Components
