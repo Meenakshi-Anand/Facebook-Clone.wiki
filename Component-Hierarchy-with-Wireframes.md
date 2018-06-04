@@ -36,16 +36,14 @@ React Component Hierarchy with Wireframes
 
 ## **Profiles and Friendship** 
 
-##  Add Friend 
-
-* ProfileView
   * Components
+    * `ProfileViewContainer`
     * `AddFriendFormContainer` 
     * `AddFriendForm`
     * State: `users`
     * Route: `/#/users/:userId`
 
-* PostIndex (of Profile )
+* Posts in Profile View
   * Components
     * `PostIndex` + `PostIndexContainer`
     * `PostIndexItems`
