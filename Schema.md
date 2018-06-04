@@ -1,4 +1,4 @@
-**Users**
+### **Users**
 
 | column_name        | data type     | details                   |
 | -------------      |:-------------:| -----:                    |
@@ -19,7 +19,7 @@
 * index on `email , unique: true`
 * index on `session_token , unique: true`
 
-**Friends**
+### **Friends**
 
 | column_name        | data type     | details                        |
 | -------------      |:-------------:| -----:                         |
@@ -36,7 +36,7 @@
   (user to whom the friend request is sent)
 * `approval_status` - default value : false 
 
-**Posts**
+### **Posts**
 
 | column_name        | data type     | details                        |
 | -------------      |:-------------:| -----:                         |
@@ -53,7 +53,7 @@
    (user on whose wall the author is posting)
 
 
-**Comments**
+### **Comments**
 
 | column_name        | data type     | details                        |
 | -------------      |:-------------:| -----:                         |
