@@ -34,8 +34,8 @@
 
 ## **Frontend Routes**
 
-* / - home page
-* /login - routes to the login page
-* /signup - routes to signup page
-* /users/:userId - routes to user profile
+* `/` - home page
+* `/login` - routes to the login page
+* `/signup` - routes to signup page
+* `/users/:userId` - routes to user profile
 
