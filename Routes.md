@@ -1,39 +1,41 @@
-**HTML**
+# Routes
 
-* GET / StaticPagesController#root
+### **HTML**
 
-**API Endpoints**
+* `GET /` `StaticPagesController#root`
 
-**users**
+## **API Endpoints**
 
-* GET /api/users - get all users (for search)
-* GET /api/users/:id - get a single user (profile page)
-* POST /api/users - sign up
+### **users**
 
-**session**
+* `GET /api/users` - get all users (for search)
+* `GET /api/users/:id` - get a single user (profile page)
+* `POST /api/users` - sign up
 
-* POST /api/session - log in
-* DELETE /api/session - log out
+### **session**
 
-**posts**
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
-* GET /api/posts - get all posts (for friends of current_user only)
-* GET /api/users/:userId/posts - get all posts for a user (profile page)
-* POST /api/posts - create a new post
-* PATCH /api/posts/:id - edit a post
-* DELETE /api/posts/:id - delete a post
+### **posts**
 
-**comments**
+* `GET /api/posts` - get all posts (for friends of current_user only)
+* `GET /api/users/:userId/posts` - get all posts for a user (profile page)
+* `POST /api/posts` - create a new post
+* `PATCH /api/posts/:id` - edit a post
+* `DELETE /api/posts/:id` - delete a post
 
-* GET /api/posts/:post_id/comments - get all comments for a post
-* POST /api/posts/:post_id/comments - create a comment on a post
-* PATCH /api/comments/:id - edit a comment
-* DELETE /api/comments/:id - delete a comment 
+### **comments**
 
-**Frontend Routes**
+* `GET /api/posts/:post_id/comments` - get all comments for a post
+* `POST /api/posts/:post_id/comments` - create a comment on a post
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - delete a comment 
 
-* / - root page
-* /login
-* /signup
-* /users/:userId - user profile
+## **Frontend Routes**
+
+* / - home page
+* /login - routes to the login page
+* /signup - routes to signup page
+* /users/:userId - routes to user profile
 
