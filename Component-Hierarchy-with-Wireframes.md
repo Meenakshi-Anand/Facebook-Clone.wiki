@@ -31,7 +31,7 @@ React Component Hierarchy with Wireframes
      * `SessionFormContainer` 
      * `SessionForm` 
      *  State: `session`
-     *  Route: `/#/logout'
+     *  Route: `/#/logout`
 
 ![logout page](https://raw.githubusercontent.com/Meenakshi-Anand/Facebook-Clone/master/design_docs/logout.jpg)
 
