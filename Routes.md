@@ -38,4 +38,7 @@
 * `/login` - routes to the login page
 * `/signup` - routes to signup page
 * `/users/:userId` - routes to user profile
+* `/users/:userId/posts` - routes to posts of the user 
+* `/users/:userId/posts/:postId/comments` - routes to comments of the user's particular post
+* `/users/:userId/newsFeed` - routes to users news feed
 
