@@ -14,7 +14,7 @@ React Component Hierarchy with Wireframes
      * `SessionFormContainer` 
      * `SessionForm` 
      *  State: `session`
-     *  Route: `/#/login'
+     *  Route: `/#/login`
 
 * Main Page 
   * Components
