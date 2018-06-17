@@ -46,4 +46,16 @@
 
 ### 8. **Production README- (06/15/2018 0.5day)**
 
+### 9. **Bonus- Search **
+  * Logged in users can search for other users
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Seeded with info to demonstrate this feature
+
+### 10. **Bonus- Photo Upload **
+  * Logged in users upload their profile and cover photos
+  * Logged in users can post photos
+  * Adequate styling
+  * Smooth, bug-free navigation
+  * Seeded with info to demonstrate this feature
 
